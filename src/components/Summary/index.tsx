@@ -30,21 +30,21 @@ export const Summary: React.FC = () => {
            <div>
                <header>
                    <p>Entradas</p>
-                   <img src={incomeImg} alt="entradas"/>
+                   <img src={incomeImg} alt=""/>
                </header>
                <strong>{FormatNumber(summary.deposits)}</strong>
             </div>
             <div>   
                <header>
                    <p>Saídas</p>
-                   <img src={outcomImg} alt="saidas"/>
+                   <img src={outcomImg} alt=""/>
                </header>
                <strong>- {FormatNumber(summary.withdraws)} </strong>
             </div>  
             <div className="hightlist-background">
                <header>
                    <p>Total</p>
-                   <img src={totalcomImg} alt="entradas"/>
+                   <img src={totalcomImg} alt=""/>
                </header>
                <strong>{FormatNumber(summary.total)} </strong>
            </div>

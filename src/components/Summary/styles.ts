@@ -5,6 +5,13 @@ export const Container = styled.div`
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
   margin-top: -10rem;
+  strong { overflow-wrap: anywhere; }
+  @media(max-width: 820px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .6rem;
+    && div { padding: 1rem; }
+    && div strong { margin-top: .25rem; font-size: 1.6rem; line-height: 1.4; }
+  }
 
   div {
     background: var(--shape);
@@ -28,7 +35,7 @@ export const Container = styled.div`
     }
 
     &.hightlist-background{
-        background: var(--green);
+        background: #087655;
         color: #fff;
     }
 
